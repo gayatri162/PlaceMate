@@ -64,16 +64,18 @@ It provides organized learning tracks, lesson-wise resources, project requiremen
 
 🛠️ Tech Stack
 
-Technology	Category	Purpose
-React	Frontend	Building interactive user interfaces
-TypeScript	Programming Language	Type-safe and maintainable code
-Vite	Build Tool	Fast development server and optimized builds
-CSS3	Styling	Responsive layouts and UI design
-Supabase	Backend as a Service	Database and backend services
-Supabase Auth	Authentication	User signup, login and email OTP verification
-React Router	Routing	Navigation between application pages
-Git & GitHub	Version Control	Source code management and collaboration
-Vercel	Deployment	Hosting and deploying the live application
+| Technology | Category	| Purpose |
+|---------------------------------|
+|React |	Frontend |	Building interactive user interfaces |
+|TypeScript |	Programming Language | Type-safe and maintainable code |
+|Vite |	Build Tool |	Fast development server and optimized builds |
+|CSS3	| Styling	| Responsive layouts and UI design |
+|Supabase	| Backend as a Service |	Database and backend services |
+|Supabase Auth	| Authentication |	User signup, login and email OTP verification |
+|React Router	| Routing	| Navigation between application pages |
+|Git & GitHub	| Version Control	| Source code management and collaboration |
+|Vercel	| Deployment	| Hosting and deploying the live application |
+|------------------------------------------------------------------|
 
 
 ⸻
@@ -112,5 +114,5 @@ Academic(2nd year) Mini Project
 
 📄 License
 
-This project is licensed under the [MIT License](License).
+This project is licensed under the [MIT License](LICENSE).
 
