@@ -112,6 +112,5 @@ Academic(2nd year) Mini Project
 
 📄 License
 
-This project is licensed under the MIT License.
+This project is licensed under the [MIT License](License).
 
-See the LICENSE file for details.
