@@ -1,63 +1,117 @@
-# PlaceMate
+PlaceMate
 
-A React + TypeScript + Vite + Supabase learning and placement-preparation platform.
+Learn Skills. Practise with Purpose. Get Placement Ready.
 
-## What's updated
+PlaceMate is a web-based learning and placement-preparation platform designed to help students and freshers develop practical technical skills through structured learning paths, curated resources, hands-on practice, and progress tracking.
 
-- Refreshed responsive landing page, authentication screens and student dashboard.
-- Light/dark theme toggle saved in the browser, so the chosen theme stays after refresh.
-- Reworked input styling and explicit input backgrounds/text colours to prevent black/blank-looking fields.
-- Course lessons now expand to show short notes, documentation links, YouTube lesson-search links and a practice task.
-- Existing Supabase email/password signup, six-digit signup OTP verification, resend OTP, login, profile editing, track loading, progress saving and certificate printing are retained.
-- Existing database table names and columns are retained; no SQL migration is required for these UI/resource changes.
+⸻
 
-## Setup
+🌐 Live Demo
 
-1. Install Node.js (use a current LTS release).
-2. In this project folder run:
+Live Website: [Click here !](https://placemate-chi.vercel.app)
 
-   ```bash
-   npm install
-   ```
+⸻
 
-3. Copy `.env.example` to `.env` and fill in your Supabase project values:
+📌 About the Project
 
-   ```env
-   VITE_SUPABASE_URL=your_supabase_project_url
-   VITE_SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_or_anon_key
-   ```
+Preparing for placements requires more than theoretical knowledge. Students need structured learning, practical experience, consistent practice, and a way to track their progress.
 
-4. Start the development server:
+PlaceMate brings these elements together in one platform.
 
-   ```bash
-   npm run dev
-   ```
+It provides organized learning tracks, lesson-wise resources, project requirements, progress tracking, and course-completion certificates through a student-friendly dashboard.
 
-5. For a production build:
+✨ Key Features
 
-   ```bash
-   npm run build
-   ```
+🔐 Authentication
 
-## Supabase checklist
+* User registration and login.
+* Six-digit email OTP verification.
+* Resend OTP functionality.
+* Supabase authentication integration.
 
-- Keep the `learning_tracks`, `profiles`, and `user_progress` tables and their existing policies.
-- The app expects `profiles.id`, `profiles.full_name`, `profiles.college` and `user_progress.user_id`, `track_id`, `completed_topics`, `completed`, `updated_at` as in the existing project.
-- For email OTP signup, enable email confirmation and set the Email OTP length to 6 in Supabase Auth settings. The confirmation email template should use `{{ .Token }}`.
-- SMTP configuration is managed in the Supabase dashboard, not in this repository.
 
-## Security
+🎯 Learning Resources
 
-The real `.env` file is intentionally not included in this ZIP. Never put a Supabase `service_role` key in a frontend `.env` file. Use only the publishable/anon key in the browser and keep Row Level Security policies enabled.
+* Short lesson explanations.
+* Topic-wise learning notes.
+* Official documentation links.
+* Recommended YouTube learning resources.
+* Practice activities.
 
-## Learning resources
+📊 Progress Tracking
 
-The course resource links open official documentation where available and YouTube search pages for video recommendations. They are external resources; PlaceMate does not host video content.
+* Lesson completion tracking.
+* Course progress monitoring.
+* Progress saved through Supabase.
+* Mandatory project submission before final course completion.
 
-## Updated PlaceMate build
-- Install dependencies with `npm install`.
-- Copy `.env.example` to `.env` and add your Supabase project URL and publishable key.
-- Start locally with `npm run dev`; create a production build with `npm run build`.
-- The profile photo, candidate type, phone number and course project URL are saved in this browser's local storage. They are not uploaded to Supabase in this version.
-- Course completion requires submitting the required final project link for the three included learning tracks.
-- Earned certificates are listed on the dashboard based on completed rows in `user_progress`.
+🏆 Certificates
+
+* Course-completion certificates.
+* Dedicated certificate collection.
+* Professional PlaceMate certificate design.
+* Print-ready certificate layout.
+
+🌙 User Experience
+
+* Responsive interface.
+* Light and dark themes.
+* Theme preference retained in the browser.
+* Student-focused dashboard.
+
+⸻
+
+
+🛠️ Tech Stack
+
+Technology	Category	Purpose
+React	Frontend	Building interactive user interfaces
+TypeScript	Programming Language	Type-safe and maintainable code
+Vite	Build Tool	Fast development server and optimized builds
+CSS3	Styling	Responsive layouts and UI design
+Supabase	Backend as a Service	Database and backend services
+Supabase Auth	Authentication	User signup, login and email OTP verification
+React Router	Routing	Navigation between application pages
+Git & GitHub	Version Control	Source code management and collaboration
+Vercel	Deployment	Hosting and deploying the live application
+
+
+⸻
+
+🗄️ Backend and Database
+
+PlaceMate uses Supabase for authentication and learner data.
+
+The application uses the following existing database tables:
+
+* learning_tracks
+* profiles
+* user_progress
+
+Supabase handles user authentication, profile information, and course progress.
+
+Email OTP verification is configured through Supabase Authentication.
+
+
+⸻
+
+
+🎯 Project Objective
+
+The objective of PlaceMate is to make technical learning more organized, practical, and accessible while helping students prepare for placement opportunities.
+
+⸻
+
+👩‍💻 Developed By
+
+Gayatri Singh
+
+Academic(2nd year) Mini Project
+
+⸻
+
+📄 License
+
+This project is licensed under the MIT License.
+
+See the LICENSE file for details.
